@@ -1,0 +1,17 @@
+{
+  "home_title": "Latest News",
+  "theme_toggle": "Switch Theme",
+  "language_toggle": "Change Language",
+  "settings": "Settings",
+  "welcome_message": "Welcome to the News App",
+  "language": "Language",
+  "lang_name": "English",
+
+  "categories": {
+    "technology": "Technology",
+    "business": "Business",
+    "health": "Health",
+    "cambodia": "Cambodia",
+    "opinion": "Opinion"
+  }
+}

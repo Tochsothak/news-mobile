@@ -1,0 +1,17 @@
+{
+  "home_title": "最新新闻",
+  "theme_toggle": "切换主题",
+  "language_toggle": "更改语言",
+  "settings": "设置",
+  "welcome_message": "欢迎使用新闻应用",
+  "language": "语言",
+  "lang_name": "英语",
+
+  "categories": {
+    "technology": "科技",
+    "business": "商业",
+    "health": "健康",
+    "cambodia": "柬埔寨",
+    "opinion": "观点"
+  }
+}

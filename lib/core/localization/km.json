@@ -1,0 +1,17 @@
+{
+  "home_title": "ព័ត៌មានថ្មីបំផុត",
+  "theme_toggle": "ប្ដូរប្រធានបទ",
+  "language_toggle": "ប្ដូរភាសា",
+  "settings": "ការកំណត់",
+  "welcome_message": "សូមស្វាគមន៍មកកាន់កម្មវិធីព័ត៌មាន",
+  "language": "ភាសា",
+  "lang_name": "ខ្មែរ",
+
+  "categories": {
+    "technology": "បច្ចេកវិទ្យា",
+    "business": "អាជីវកម្ម",
+    "health": "សុខភាព",
+    "cambodia": "កម្ពុជា",
+    "opinion": "មតិយោបល់"
+  }
+}
